@@ -8,5 +8,10 @@ Bayesian method
 ---------------
 
 The Bayesian is as follow. By Bayesian formula,
-..math::
-  p( y = 1 \sim x ) = \frac{ p (x, y = 1) }{ p(x) }.
+..python::
+  def prob_y_is_1 (x):
+     return 
+***
+
+
+***
