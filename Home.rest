@@ -1,0 +1,12 @@
+Welcome to the coffee-tuner wiki!
+
+Notation
+--------
+Let :math:`y` be the taste of the coffee, value of which is either :math:`0` (tastes bad) or :math:`1` (tastes good); :math:`x` the parameters (as a vector of :code:`float` s); :math:`y = f(x; w)` as the model, where :math:`w` the model parameters  (as a vector of :code:`float` s). Even though we will specifically choose one later, the model :math:`f` can be arbitrary in principle.
+
+Bayesian method
+---------------
+
+The Bayesian is as follow. By Bayesian formula,
+..math::
+  p( y = 1 \sim x ) = \frac{ p (x, y = 1) }{ p(x) }.
